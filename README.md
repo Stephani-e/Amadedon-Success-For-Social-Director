@@ -1,22 +1,22 @@
-# Amadedon Success for Social Director 🗳️
+# Amadedon Success for Social Director
 
 **Your Voice • Her Action | The Social Blueprint Agenda**
 
 This repository contains the official campaign landing page and digital manifesto for Amadedon Success, running for Social Director. Rather than a traditional text-heavy document, this project transforms her "Social Blueprint" into an engaging, responsive, and easy-to-navigate web experience for voters.
 
-## ✨ Features
+## Features
 
 - **The Social Blueprint:** Breaks down the comprehensive campaign agenda into highly digestible, visually appealing sections.
 - **Responsive Design:** Fully optimized for mobile, tablet, and desktop viewing so students can read it on the go.
 - **Modern UI/UX:** Utilizes an alternating Z-pattern layout to maintain reader engagement and highlight key campaign pillars (Extroverts, Introverts, Ambiverts).
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework:** [Next.js](https://nextjs.org/)
 - **Styling:** [Tailwind CSS](https://tailwindcss.com/)
 - **Deployment:** Optimized for hosting on [Vercel](https://vercel.com/)
 
-## 🚀 Getting Started
+## Getting Started
 
 To run this project locally and make edits, follow these steps:
 
@@ -34,4 +34,5 @@ To run this project locally and make edits, follow these steps:
    npm run dev
    
 4. **View the site:**
-   Open http://localhost:3000 in your browser to see the landing page. The page will automatically update as you edit app/page.tsx (or pages/index.tsx depending on your routing).
+   Open http://localhost:3000 in your browser to see the landing page. The page will automatically update as you edit app/page.tsx (or
+   pages/index.tsx depending on your routing).
