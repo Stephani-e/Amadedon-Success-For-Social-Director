@@ -1,5 +1,6 @@
 "use client";
 import Head from 'next/head';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 
 // Fixed TypeScript variants by adding `as const`
@@ -28,8 +29,8 @@ export default function AmadedonManifesto() {
         </Head>
 
         {/* Hero Section */}
-        <section className="relative min-h-[95vh] flex flex-col items-center justify-center p-6 bg-gradient-to-br from-red-950 via-red-900 to-black text-white text-center overflow-hidden">
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-red-600 rounded-full blur-[120px] opacity-20 pointer-events-none"></div>
+        <section className="relative min-h-[95vh] flex flex-col items-center justify-center p-6 bg-linear-to-br from-red-950 via-red-900 to-black text-white text-center overflow-hidden">
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-150 h-150 bg-red-600 rounded-full blur-[120px] opacity-20 pointer-events-none"></div>
 
           <motion.div
               initial={{ scale: 0.8, opacity: 0, rotate: -2 }}
@@ -37,14 +38,14 @@ export default function AmadedonManifesto() {
               transition={{ duration: 1, ease: "easeOut" as const }}
               className="relative z-10 w-64 h-80 md:w-80 md:h-96 mb-8 rounded-2xl overflow-hidden border border-white/20 shadow-[0_0_50px_rgba(220,38,38,0.4)] bg-white flex items-center justify-center"
           >
-            <img src="/success.png" alt="Amadedon Success Campaign Poster" className="object-cover w-full h-full" />
+            <Image src="/success.png" alt="Amadedon Success Campaign Poster" fill className="object-cover" />
           </motion.div>
 
           <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3, duration: 0.8 }}
-              className="relative z-10 text-5xl md:text-7xl font-black tracking-tighter mb-2 text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400 uppercase"
+              className="relative z-10 text-5xl md:text-7xl font-black tracking-tighter mb-2 text-transparent bg-clip-text bg-linear-to-r from-white to-gray-400 uppercase"
           >
             Amadedon Success
           </motion.h1>
@@ -92,22 +93,22 @@ export default function AmadedonManifesto() {
               />
             </div>
             <div className="md:w-1/2">
-              <h3 className="text-4xl md:text-5xl font-black mb-8 text-transparent bg-clip-text bg-gradient-to-r from-red-700 to-red-500">Building the Blueprint</h3>
+              <h3 className="text-4xl md:text-5xl font-black mb-8 text-transparent bg-clip-text bg-linear-to-r from-red-700 to-red-500">Building the Blueprint</h3>
               <ul className="space-y-6 text-lg text-gray-700">
                 <motion.li variants={fadeUp} className="flex items-start">
-                  <span className="flex-shrink-0 w-8 h-8 rounded-full bg-red-100 text-red-700 flex items-center justify-center font-bold mr-4">B</span>
+                  <span className="shrink-0 w-8 h-8 rounded-full bg-red-100 text-red-700 flex items-center justify-center font-bold mr-4">B</span>
                   <span>Building sustainable and structured social systems</span>
                 </motion.li>
                 <motion.li variants={fadeUp} className="flex items-start">
-                  <span className="flex-shrink-0 w-8 h-8 rounded-full bg-red-100 text-red-700 flex items-center justify-center font-bold mr-4">L</span>
+                  <span className="shrink-0 w-8 h-8 rounded-full bg-red-100 text-red-700 flex items-center justify-center font-bold mr-4">L</span>
                   <span>Lively campus engagement reflecting student energy</span>
                 </motion.li>
                 <motion.li variants={fadeUp} className="flex items-start">
-                  <span className="flex-shrink-0 w-8 h-8 rounded-full bg-red-100 text-red-700 flex items-center justify-center font-bold mr-4">U</span>
+                  <span className="shrink-0 w-8 h-8 rounded-full bg-red-100 text-red-700 flex items-center justify-center font-bold mr-4">U</span>
                   <span>Unforgettable experiences leaving lasting impact</span>
                 </motion.li>
                 <motion.li variants={fadeUp} className="flex items-start">
-                  <span className="flex-shrink-0 w-8 h-8 rounded-full bg-red-100 text-red-700 flex items-center justify-center font-bold mr-4">E</span>
+                  <span className="shrink-0h-8 rounded-full bg-red-100 text-red-700 flex items-center justify-center font-bold mr-4">E</span>
                   <span>Experiences that are inclusive and student-centered</span>
                 </motion.li>
               </ul>
@@ -138,7 +139,7 @@ export default function AmadedonManifesto() {
               </motion.div>
               <motion.div variants={fadeUp} className="p-8 bg-gray-50 rounded-2xl border border-gray-100">
                 <h4 className="text-2xl font-bold mb-2 text-red-700">Mentorship & Outreach</h4>
-                <p className="text-gray-600">Connecting juniors with seniors and professionals, alongside the "Beyond the Ward" social impact health initiative.</p>
+                <p className="text-gray-600">Connecting juniors with seniors and professionals, alongside the &quot;Beyond the Ward&quot; social impact health initiative.</p>
               </motion.div>
             </div>
           </motion.div>
@@ -177,8 +178,8 @@ export default function AmadedonManifesto() {
 
         {/* Section 4: Social Energies (Interactive Cards) */}
         <section className="bg-gray-900 text-white py-24 px-6 relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-red-900 rounded-full blur-[150px] opacity-30 pointer-events-none"></div>
-          <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-blue-900 rounded-full blur-[150px] opacity-30 pointer-events-none"></div>
+          <div className="absolute top-0 right-0 w-125 h-125 bg-red-900 rounded-full blur-[150px] opacity-30 pointer-events-none"></div>
+          <div className="absolute bottom-0 left-0 w-125 h-125 bg-blue-900 rounded-full blur-[150px] opacity-30 pointer-events-none"></div>
 
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={staggerContainer} className="max-w-6xl mx-auto relative z-10">
             <div className="text-center mb-16">
